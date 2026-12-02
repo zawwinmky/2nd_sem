@@ -1,11 +1,18 @@
 #include <iostream>
 
 
+int add(int a, int b=5);
+void greet(std::string name="World");
 int main() {
-    int a{10};
+    greet();
+    return 0;
+}
 
-    int* p{&a};
+void greet(std::string name) {
+        std::cout << "Hello "<< name << "\n";
+        std::cout << add(5) << std::endl;
+}
 
-    std::cout << *p << std::endl;
-
+int add(int a, int b) {
+    return a + b;
 }

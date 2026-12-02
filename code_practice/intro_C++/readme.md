@@ -88,4 +88,61 @@ Constants 2 types (Named constants and Literal Constants)
     eg
     int add(int a, int b) { return a + b ; }
     double add(double a, double b ) { return a + b ; } 
+7. Function
+    default value in function parameter can only set in function declaration : not in function implementation
+    ie
+    int add(int a, int b = 5);
+    int main(){
+        int result = add(10);
+    }
+    int add(int a, int b) { return a + b ; }
+ 8. Function
+    default value in function parameter can only set in function declaration : not in function implementation
+    ie
+    int add(int a, int b = 5);
+    int main(){
+        int result = add(10);
+    }
+    int add(int a, int b) { return a + b ; }
+ 9. Function
+    default value in function parameter can only set in function declaration : not in function implementation
+    ie
+    int add(int a, int b = 5);
+    int main(){
+        int result = add(10);
+    }
+    int add(int a, int b) { return a + b ; }
+ 7. Function
+    default value in function parameter can only set in function declaration : not in function implementation
+    ie
+    int add(int a, int b = 5);
+    int main(){
+        int result = add(10);
+    }
+    int add(int a, int b) { return a + b ; }
+ 7. Function
+    default value in function parameter can only set in function declaration : not in function implementation
+    ie
+    int add(int a, int b = 5);
+    int main(){
+        int result = add(10);
+    }
+    int add(int a, int b) { return a + b ; }
+ 7. Function
+    default value in function parameter can only set in function declaration : not in function implementation
+    ie
+    int add(int a, int b = 5);
+    int main(){
+        int result = add(10);
+    }
+    int add(int a, int b) { return a + b ; }
 
+ 7. Function
+    default value in function parameter can only set in function declaration : not in function implementation
+    ie
+    int add(int a, int b = 5);
+    int main(){
+        int result = add(10);
+    }
+    int add(int a, int b) { return a + b ; }
+ 
