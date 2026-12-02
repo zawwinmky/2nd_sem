@@ -83,3 +83,9 @@ Constants 2 types (Named constants and Literal Constants)
         int x{10};
         int& test{x}; <=== this is the correct reference
     ii. References cannot be changed.
+6. Function overloading
+    in C++, functions can have same name if they have differenent types of return or parameter
+    eg
+    int add(int a, int b) { return a + b ; }
+    double add(double a, double b ) { return a + b ; } 
+
