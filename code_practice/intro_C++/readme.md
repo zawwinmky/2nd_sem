@@ -146,3 +146,6 @@ Constants 2 types (Named constants and Literal Constants)
     }
     int add(int a, int b) { return a + b ; }
  
+8. Class
+    By default, class's members and methods are private.
+    
