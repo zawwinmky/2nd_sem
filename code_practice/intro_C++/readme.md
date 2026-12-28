@@ -148,4 +148,8 @@ Constants 2 types (Named constants and Literal Constants)
  
 8. Class
     By default, class's members and methods are private.
-    
+
+##Arrays
+    if you pass an array into a function, it passes the reference (address) of the array, pass by reference by default
+    to prevent data changes with function, can pass array with const array
+    eg. function(const int array[]) 
