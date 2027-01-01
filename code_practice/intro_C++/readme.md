@@ -13,6 +13,7 @@
     3. int c(5);     // 3. Direct initialization
     4. int d{5};     // 4. Direct-list (brace) initialization
     5. int e{};      // 5. Value initialization
+
 Constants 2 types (Named constants and Literal Constants)
 1.Three Named Constants 
     1.1 var constants
@@ -22,7 +23,6 @@ Constants 2 types (Named constants and Literal Constants)
 
     1.2 macros
         ## macros are defined using # sign and define keyword
-        
         two types of macros
         
         1. object like macro
@@ -30,13 +30,13 @@ Constants 2 types (Named constants and Literal Constants)
 
         2. function like macro
             eg. #define MUL(a,b) a*b
-
-    macros are replaced before compilation by the preprocessor
+            
+        macros are replaced before compilation by the preprocessor
     
     1.3 enumerated constants
-    Enums are just list that contains only named constant integers 
-    Example: enum TrafficLight {RED, GREEN, BLUE}; ==> in that case RED = 0, GREEN = 1, BLUE = 2, default index value
-    another way to create with assignment : enum TrafficLight {RED = 1, GREEN = 2, BLUE = 3};
+        Enums are just list that contains only named constant integers 
+        Example: enum TrafficLight {RED, GREEN, BLUE}; ==> in that case RED = 0, GREEN = 1, BLUE = 2, default index value
+        another way to create with assignment : enum TrafficLight {RED = 1, GREEN = 2, BLUE = 3};
 
 2. Literal constants 
     just values directly used in the code, 
@@ -56,7 +56,6 @@ Constants 2 types (Named constants and Literal Constants)
     2. float or double
         4.5; ===> this is double by default
         4.5f; ===> this is float
-
         science form ==> double num{5.2e7};
 
 3. Data types:
@@ -67,9 +66,7 @@ Constants 2 types (Named constants and Literal Constants)
             4 bytes on windows/ 8 bytes on UNIX systems
         1.4 long long int (size 8 bytes) 
         They all can be singed or unsigned int.
-
     2. char ==> size 1 byte (8 bits) 
-
     3. float ==> size 4bytes represent float number precision up to 7 decimal digit
     4. double ==> size 8bytes represent float number precision up to 15 decimal digit
     5. bool ==> size 1 bytes ( 8 bits )
@@ -83,61 +80,14 @@ Constants 2 types (Named constants and Literal Constants)
         int x{10};
         int& test{x}; <=== this is the correct reference
     ii. References cannot be changed.
+
 6. Function overloading
-    in C++, functions can have same name if they have different types of parameters
+    in C++, functions can have same name if they have different types of parameters, they can have same return type
     eg
     int add(int a, int b) { return a + b ; }
     double add(double a, double b ) { return a + b ; } 
-7. Function
-    default value in function parameter can only set in function declaration : not in function implementation
-    ie
-    int add(int a, int b = 5);
-    int main(){
-        int result = add(10);
-    }
-    int add(int a, int b) { return a + b ; }
- 8. Function
-    default value in function parameter can only set in function declaration : not in function implementation
-    ie
-    int add(int a, int b = 5);
-    int main(){
-        int result = add(10);
-    }
-    int add(int a, int b) { return a + b ; }
- 9. Function
-    default value in function parameter can only set in function declaration : not in function implementation
-    ie
-    int add(int a, int b = 5);
-    int main(){
-        int result = add(10);
-    }
-    int add(int a, int b) { return a + b ; }
- 7. Function
-    default value in function parameter can only set in function declaration : not in function implementation
-    ie
-    int add(int a, int b = 5);
-    int main(){
-        int result = add(10);
-    }
-    int add(int a, int b) { return a + b ; }
- 7. Function
-    default value in function parameter can only set in function declaration : not in function implementation
-    ie
-    int add(int a, int b = 5);
-    int main(){
-        int result = add(10);
-    }
-    int add(int a, int b) { return a + b ; }
- 7. Function
-    default value in function parameter can only set in function declaration : not in function implementation
-    ie
-    int add(int a, int b = 5);
-    int main(){
-        int result = add(10);
-    }
-    int add(int a, int b) { return a + b ; }
 
- 7. Function
+7. Function
     default value in function parameter can only set in function declaration : not in function implementation
     ie
     int add(int a, int b = 5);
